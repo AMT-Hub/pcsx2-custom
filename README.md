@@ -8,13 +8,19 @@ Discovery is scheduled hourly at **:53 UTC**. GitHub may delay or drop scheduled
 
 ## Check history
 
-- **Last successful check:** [2026-12-05T08:36:58.620913+00:00](https://github.com/AMT-Hub/pcsx2-custom/actions/runs/47499933587/attempts/1) — event `schedule`.
-- **Last successful scheduled check:** [2026-12-05T08:36:58.620913+00:00](https://github.com/AMT-Hub/pcsx2-custom/actions/runs/47499933587/attempts/1) — event `schedule`.
+- **Last successful check:** [2026-12-05T17:36:57.323988+00:00](https://github.com/AMT-Hub/pcsx2-custom/actions/runs/47548698138/attempts/1) — event `schedule`.
+- **Last successful scheduled check:** [2026-12-05T17:36:57.323988+00:00](https://github.com/AMT-Hub/pcsx2-custom/actions/runs/47548698138/attempts/1) — event `schedule`.
 
 Push/manual checks do not verify the scheduled trigger. If the scheduled timestamp is missing or more than three hours old, investigate scheduling in Actions. These are fixed timestamps, not a live health badge. [Machine-readable last check](last-check.json).
 
 ## Reports against the current baseline
 
+- [v2.9.217 / ed0665a5cbd3](reports/v2.9.217/bb05f91962bf972676c7c1469c3070f8436fe842291f4c93741e36b2346bd504.md) — 2026-12-05T17:36:16.008984+00:00
+- [v2.9.216 / 183fdbb79185](reports/v2.9.216/2334f2f5bf0c246c0a60646871f9c6efebf22e9aac0eecf600293a4e26967185.md) — 2026-12-05T17:36:16.008984+00:00
+- [v2.9.215 / ac2e6bbfa47b](reports/v2.9.215/3962f359612b575e8ed44bcda9c4c15393b5e4f70b6677a9c9f5a2e24d2fa667.md) — 2026-12-05T17:36:16.008984+00:00
+- [v2.9.214 / 4e2b8743dfa0](reports/v2.9.214/d4d462833173b52789a88ac8b43994e0e17facabc8d34ad26b0f673a89bd8298.md) — 2026-12-05T17:36:16.008984+00:00
+- [v2.9.213 / c97af2d6a95d](reports/v2.9.213/c2d79313f514407cf999142e6d315ffef0fc05ad97f1ddd79472798f3472937b.md) — 2026-12-05T17:36:16.008984+00:00
+- [v2.9.212 / 5ddba78174b5](reports/v2.9.212/1d8756251e3a9af087a242be2e5b373d69ff6059ce91afe33072fa21a031ba06.md) — 2026-12-05T17:36:16.008984+00:00
 - [v2.9.211 / ea17ec7c262e](reports/v2.9.211/84d89f95536527ef28a51f2383c56093bd1d4be713ae492bd186166ebdf89083.md) — 2026-12-05T00:20:40.428658+00:00
 - [v2.9.210 / b0e6ed642c2f](reports/v2.9.210/641257880612ea54bde0dcb6302fa660a7c74317547528c864b9563e06782057.md) — 2026-12-04T08:43:11.591535+00:00
 - [v2.9.209 / 9ccbf4c46691](reports/v2.9.209/3a013113ef46f0aeab4f6f568f1e4f2e2bdb7b9de319686a828c342d37bb4e0a.md) — 2026-12-04T08:43:11.591535+00:00
