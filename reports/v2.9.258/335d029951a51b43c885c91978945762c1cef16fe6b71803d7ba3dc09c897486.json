@@ -1,0 +1,2590 @@
+{
+  "ahead_by": 285,
+  "assessed_at": "2026-12-22T17:19:27.938289+00:00",
+  "behind_by": 0,
+  "build_permitted": false,
+  "changed_file_list_complete": false,
+  "changed_files": [
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/ISSUE_TEMPLATE/app_bug_report.yaml",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/cron_update_base_translation.yml",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "Controller input / hotkeys"
+      ],
+      "file": ".github/workflows/cron_update_controller_db.yml",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/release_cut_new.yml",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/linux/build-dependencies-qt.sh",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/linux/flatpak/modules/20-sdl3.json",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/macos/build-dependencies-universal.sh",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/macos/build-dependencies.sh",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/macos/qt-macos11compat.patch",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/windows/build-dependencies-arm64.bat",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/windows/build-dependencies.bat",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/windows_build_qt.yml",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/d3d12memalloc/CHANGELOG.md",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/d3d12memalloc/README.md",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/d3d12memalloc/include/D3D12MemAlloc.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/d3d12memalloc/src/D3D12MemAlloc.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/discord-rpc/include/discord_rpc.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/discord-rpc/src/serialization.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/CHANGELOG.txt",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "Portable settings / launch / updater integration",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/include/imconfig.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/include/imgui.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/include/imgui_internal.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/src/imgui.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/src/imgui_demo.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/src/imgui_draw.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/src/imgui_freetype.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/src/imgui_tables.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/src/imgui_widgets.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/lzma/include/7zVersion.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/lzma/include/CpuArch.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/lzma/lzma-history.txt",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/lzma/src/XzDec.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/CHANGELOG.md",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/README.md",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_mem_alloc.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vk_mem_alloc.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/GameIndex.yaml",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/applications-system.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/back-icon.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/desktop-mode.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/drive-cdrom.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/exit.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/media-cdrom.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/no-save.png",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/no-save.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/placeholder.png",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/placeholder.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/start-bios.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/start-file.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/start-game.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys"
+      ],
+      "file": "bin/resources/game_controller_db.txt",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/icons/gear.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/shaders/common/ffx_a.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/shaders/dx11/convert.fx",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/shaders/dx11/tfx.fx",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/shaders/opengl/convert.glsl",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/shaders/opengl/tfx_fs.glsl",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/shaders/opengl/tfx_vgs.glsl",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/shaders/vulkan/convert.glsl",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/shaders/vulkan/tfx.glsl",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "cmake/SearchForStuff.cmake",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "common/FileSystem.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "common/StringUtil.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "common/StringUtil.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-gsrunner/Main.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-gsrunner/comparer.js",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-gsrunner/test_check_dumps.py",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/AutoUpdaterDialog.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "pcsx2-qt/CMakeLists.txt",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/CoverDownloadDialog.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/CoverDownloadDialog.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/Debugger/DebuggerWindow.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/Debugger/DebuggerWindow.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/Debugger/DisassemblyView.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/Debugger/DisassemblyView.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/Debugger/ModuleModel.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/Debugger/StackModel.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Sorting Titles / game list"
+      ],
+      "file": "pcsx2-qt/GameList/GameListModel.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Sorting Titles / game list"
+      ],
+      "file": "pcsx2-qt/GameList/GameListModel.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Sorting Titles / game list"
+      ],
+      "file": "pcsx2-qt/GameList/GameListWidget.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Sorting Titles / game list"
+      ],
+      "file": "pcsx2-qt/GameList/GameListWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "pcsx2-qt/MainWindow.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "pcsx2-qt/MainWindow.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "pcsx2-qt/MainWindow.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "pcsx2-qt/QtHost.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/QtUtils.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/QtUtils.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/SettingWidgetBinder.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/AchievementLoginDialog.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/AchievementSettingsWidget.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/AchievementSettingsWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/AudioSettingsWidget.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/AudioSettingsWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/BIOSSettingsWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys",
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/ControllerBindingWidget.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys",
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/ControllerBindingWidget.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys",
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/ControllerBindingWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys",
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/ControllerBindingWidget_DualShock1.ui",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys",
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/ControllerGlobalSettingsWidget.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys",
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/ControllerGlobalSettingsWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys",
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/ControllerMacroEditWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys",
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/ControllerMouseSettingsDialog.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys",
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/ControllerSettingWidgetBinder.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys",
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/ControllerSettingsWindow.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys",
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/ControllerSettingsWindow.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/DebugGSSettingsTab.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/DebugSettingsWidget.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/DebugUserInterfaceSettingsTab.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/EmulationSettingsWidget.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/EmulationSettingsWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/FolderSettingsWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration",
+        "Sorting Titles / game list"
+      ],
+      "file": "pcsx2-qt/Settings/GameListSettingsWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration",
+        "Sorting Titles / game list"
+      ],
+      "file": "pcsx2-qt/Settings/GameSummaryWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/GraphicsAdvancedSettingsTab.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/GraphicsDisplaySettingsTab.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/GraphicsHardwareFixesSettingsTab.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/GraphicsHardwareRenderingSettingsTab.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/GraphicsMediaCaptureSettingsTab.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/GraphicsPostProcessingSettingsTab.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/GraphicsSettingsWidget.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/GraphicsSoftwareRenderingSettingsTab.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/GraphicsTextureReplacementSettingsTab.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/GraphicsUpscalingFixesSettingsTab.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/InterfaceSettingsWidget.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/InterfaceSettingsWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/MemoryCardCreateDialog.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/MemoryCardCreateDialog.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/MemoryCardSettingsWidget.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/MemoryCardSettingsWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/OSDSettingsWidget.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/OSDSettingsWidget.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/OSDSettingsWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/SettingsWindow.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/SettingsWindow.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/Settings/USBDeviceWidget.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/SetupWizardDialog.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/SetupWizardDialog.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/ShortcutCreationDialog.ui",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/Translations/pcsx2-qt_en.ts",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "pcsx2-qt/pcsx2-qt.vcxproj",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/pcsx2-qt.vcxproj.filters",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/Popn-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/Popn-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/arrow-down-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/arrow-left-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/arrow-left-right-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/arrow-right-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/arrow-up-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/artboard-2-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/artboard-line.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/at-line.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/at.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/band-aid-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/bandage-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/book-atlas-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/book-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/book.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/booklet.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/brush-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/brush-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/bug-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/bug-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/buzz-controller-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/camera-video-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/camera-video.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/cheats-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/cheats-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/checkbox-multiple-blank-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/chip-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/chip-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/clipboard-list-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/close-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/controller-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/controller-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/controller-strike-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Controller input / hotkeys"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/controller-strike-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/dashboard-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/dashboard-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/debug-step-into-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/debug-step-out-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/debug-step-over-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/delete-back-2-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/delete-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/disc-2-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/disc-eject-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/disc-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/discord.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/dj-hero-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/door-open-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/download-2-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/download-line.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/drum-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/eject-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/eject-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/emulation-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/enbiggen-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/exit-line.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/eyetoy-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/fast-forward-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/fast-forward-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/file-add-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/file-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/file-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/file-list-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/file-minus-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/file-plus-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/file-reduce-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/file-search-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/file-search-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/file-settings-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/file-settings-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/filter-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/filter-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/flashlight-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/floppy-in-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/floppy-in-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/floppy-out-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/floppy-out-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/folder-add-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/folder-add-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/folder-open-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/folder-open-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/folder-reduce-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/folder-reduce-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/folder-settings-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/folder-settings-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/fullscreen-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/function-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/gametrak-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/github.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/global-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/globe-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/guitar-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/guncon2-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/headset-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/headset-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/heart-circle-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/image-fill.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/interface-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/interface-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/jogcon-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/key-solid-full.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/keyboard-2-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/keyboard-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/keyboard-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/lightbulb-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/lightbulb-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/lightning-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/list-check.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/list-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/lock-fill.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/lock-unlock-fill.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/login-box-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/magnifier-line.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/memcard-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/memcard-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/mic-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/minus-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/mouse-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/mouse-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/msd-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/negcon-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/pause-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/pause-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/pencil-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/pencil-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/pin-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/pin-filled.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/play-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/play-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/plus-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/price-tag-2-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/price-tag-3-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/price-tag-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/price-tag-list-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/printer-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/printer-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/realplay-sphere-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/realplay-sphere-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/refresh-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/restart-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/save-3-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/save-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/screenshot-2-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/screenshot-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/seamic-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/search-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/settings-3-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Portable settings / launch / updater integration"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/settings-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/shut-down-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/speed-line-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/speed-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/tools-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/train-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/train-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/trash-fill.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/trophy-fill.svg",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/trophy-line.svg",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/tv-2-line.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "pcsx2-qt/resources/icons/black/svg/usb-fill.svg",
+      "previous_file": null,
+      "status": "modified"
+    }
+  ],
+  "comparison_status": "ahead",
+  "expected_windows_asset": "pcsx2-v2.9.258-windows-x64-Qt.7z",
+  "identity": {
+    "assets": [
+      {
+        "digest": "sha256:c4d15ebe75f68c63a8462dea27212ecef8ceacae1184c3a885d42ef33c6fd472",
+        "id": 920961733,
+        "name": "pcsx2-v2.9.258-linux-appimage-x64-Qt.AppImage",
+        "size": 60652024,
+        "state": "uploaded",
+        "updated_at": "2026-12-22T10:25:09Z"
+      },
+      {
+        "digest": "sha256:c81b5df523cb64b3f9f191db92ea84352236e786f2881a2b08b53ffbba98635c",
+        "id": 920961736,
+        "name": "pcsx2-v2.9.258-linux-flatpak-x64-Qt.flatpak",
+        "size": 28862416,
+        "state": "uploaded",
+        "updated_at": "2026-12-22T10:25:08Z"
+      },
+      {
+        "digest": "sha256:b02a2aacd6c3cb00775daefe1686bd9af2f820fd7a76e3ca5771115ce95f1063",
+        "id": 920961741,
+        "name": "pcsx2-v2.9.258-macos-Qt.tar.xz",
+        "size": 24652856,
+        "state": "uploaded",
+        "updated_at": "2026-12-22T10:25:08Z"
+      },
+      {
+        "digest": "sha256:adcee9ea0dd4917c9ce1c8de6eb6c52de0e2286f2d857c73fc848d6202c7686d",
+        "id": 920961729,
+        "name": "pcsx2-v2.9.258-windows-x64-Qt-symbols.7z",
+        "size": 21345008,
+        "state": "uploaded",
+        "updated_at": "2026-12-22T10:25:08Z"
+      },
+      {
+        "digest": "sha256:c082cb6544dfcc901cbc260c2e3cece5d6cb3d11aca5ccb55dcc9f0728fba4cf",
+        "id": 920961738,
+        "name": "pcsx2-v2.9.258-windows-x64-Qt.7z",
+        "size": 31926540,
+        "state": "uploaded",
+        "updated_at": "2026-12-22T10:25:10Z"
+      }
+    ],
+    "baseline_commit": "e35cb2c87590bc3d127b3bb4dd222b01e598c9a4",
+    "baseline_tag": "v2.9.127",
+    "commit": "af128f3b810607ba3484184508bb4266e05be809",
+    "policy_fingerprint": "15c3ecbf3c5911e3c07caef107ec3d0dc5f3b9f82f4c6e8d0f35dbb4842c545f",
+    "policy_version": 1,
+    "published_at": "2026-12-22T10:25:11Z",
+    "release_id": 492605494,
+    "tag": "v2.9.258"
+  },
+  "integration_checks": [
+    {
+      "actual": "d098b992761d7c67e2b26a24c9eaf2b2ad5df9bf960156de5522f476392d1200",
+      "expected": "629f3d675e82ad19e1bb4a2a8059a6d88b32db3947f2677949b69bbe0f2bf997",
+      "file": "pcsx2-qt/AutoUpdaterDialog.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "a02e657cc1fdd50f48b68602df0463bc886f096e7753525a4f7c458dfb547c9d",
+      "expected": "a02e657cc1fdd50f48b68602df0463bc886f096e7753525a4f7c458dfb547c9d",
+      "file": "pcsx2-qt/DisplayWidget.cpp",
+      "status": "unchanged"
+    },
+    {
+      "actual": "19b625cba048eb8c63e1f9fedbbecdf0ecb112616162ba43de41f74572793d35",
+      "expected": "a0b1009e66854e33920f3a106092ee41b7de29acd882b0935f3fb48c59fef042",
+      "file": "pcsx2-qt/GameList/GameListModel.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "f86f79ef7d346e709271d0d10269adfc2711ef4e4a2dd50735d9b3ade2b43423",
+      "expected": "1ffe8da8dc25575b38f5a3edf89cb494d015347751fe500955f314cd4d31e4c3",
+      "file": "pcsx2-qt/GameList/GameListWidget.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "41b135ab43db859839acd8e4bb074842ea488d3bb5cb30bd012dd0db7e1596a7",
+      "expected": "41b135ab43db859839acd8e4bb074842ea488d3bb5cb30bd012dd0db7e1596a7",
+      "file": "pcsx2-qt/GameList/GameListWidget.h",
+      "status": "unchanged"
+    },
+    {
+      "actual": "8cee70731a9c9a236d6e4c5f8643cf36ee15c8c0a25f1b9347d40d9428e0bd30",
+      "expected": "9d641aba12be80a96fbd9060875af137800d81ab9cb687e2dd8b7e70f10cd3e7",
+      "file": "pcsx2-qt/MainWindow.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "a3da32042e3b159db49036b80514af8016c6cc253c2b001363633c5ca4b952f2",
+      "expected": "9790442d27fc8603e696d1aa81fbcc208dfd396391d666f42114a2dff5cb59a8",
+      "file": "pcsx2-qt/MainWindow.h",
+      "status": "changed"
+    },
+    {
+      "actual": "01a7ae87a9592e5d19aed2f54b4d90c43d0dbe97fd2542a46c869a628489948a",
+      "expected": "37e9b3f09d42c7bb5e1a71bef3aa1ee2d2ff8630e4f7d6aa5248c0d6c79fd9ed",
+      "file": "pcsx2-qt/QtHost.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "94cc3351e4a637da23b9b8a19ee7f6de3cdf14ebc93bd655f82f98b9ab503044",
+      "expected": "94cc3351e4a637da23b9b8a19ee7f6de3cdf14ebc93bd655f82f98b9ab503044",
+      "file": "pcsx2-qt/Settings/GameSummaryWidget.cpp",
+      "status": "unchanged"
+    },
+    {
+      "actual": "4149d9df189104ba805309e0c22a720d473ec54113416b19e1240c0db4557ac8",
+      "expected": "dd0b071b8a590e4f198b8ff09375db61c3bd63ec84ec596a7fe93a5674110d5a",
+      "file": "pcsx2/GameList.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "b759b4a0c01a3b47b6ee52b09de3d888c77ef2cbfa1219744be275c31dfa2fd7",
+      "expected": "4a3392d4701da9efd1c965718bf74a8e463c507c756b01eb9fae299b23ba2cc0",
+      "file": "pcsx2/GameList.h",
+      "status": "changed"
+    },
+    {
+      "actual": "102e70ef564fd16686e004e4746376f2e72313292862911390608374b672cfc7",
+      "expected": "57532cc8ee102995e3ce8138bb45cfa83854f67affe9a4b86f9f81cbc3043e95",
+      "file": "pcsx2/VMManager.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "49d52e3ccc98037ef62f6405748f1884a76357afe338885c1acfbe6a747ca552",
+      "expected": "49d52e3ccc98037ef62f6405748f1884a76357afe338885c1acfbe6a747ca552",
+      "file": "pcsx2/ps2/BiosTools.cpp",
+      "status": "unchanged"
+    },
+    {
+      "actual": "7aa9e339f2f3efdc4b59c6a8d8f608b0dcca4170fcaf42299570d564be14ac83",
+      "expected": "7aa9e339f2f3efdc4b59c6a8d8f608b0dcca4170fcaf42299570d564be14ac83",
+      "file": "pcsx2/ps2/BiosTools.h",
+      "status": "unchanged"
+    }
+  ],
+  "limitations": [
+    "Path-based hints and file hashes are not behavioural compatibility tests.",
+    "Dependency binaries, official archives and release asset hashes are not verified here.",
+    "Human source review, custom build and Windows acceptance are still required."
+  ],
+  "release_approved": false,
+  "schema": 1,
+  "status": "review-required",
+  "warnings": [
+    "GitHub limits this comparison to 300 files; the full change list needs a local source review."
+  ],
+  "windows_asset_available": true
+}

@@ -8,13 +8,17 @@ Discovery is scheduled hourly at **:53 UTC**. GitHub may delay or drop scheduled
 
 ## Check history
 
-- **Last successful check:** [2026-12-22T09:41:08.960182+00:00](https://github.com/AMT-Hub/pcsx2-custom/actions/runs/51024539708/attempts/1) — event `schedule`.
-- **Last successful scheduled check:** [2026-12-22T09:41:08.960182+00:00](https://github.com/AMT-Hub/pcsx2-custom/actions/runs/51024539708/attempts/1) — event `schedule`.
+- **Last successful check:** [2026-12-22T17:20:04.939223+00:00](https://github.com/AMT-Hub/pcsx2-custom/actions/runs/51120903099/attempts/1) — event `schedule`.
+- **Last successful scheduled check:** [2026-12-22T17:20:04.939223+00:00](https://github.com/AMT-Hub/pcsx2-custom/actions/runs/51120903099/attempts/1) — event `schedule`.
 
 Push/manual checks do not verify the scheduled trigger. If the scheduled timestamp is missing or more than three hours old, investigate scheduling in Actions. These are fixed timestamps, not a live health badge. [Machine-readable last check](last-check.json).
 
 ## Reports against the current baseline
 
+- [v2.9.258 / af128f3b8106](reports/v2.9.258/335d029951a51b43c885c91978945762c1cef16fe6b71803d7ba3dc09c897486.md) — 2026-12-22T17:19:27.938289+00:00
+- [v2.9.257 / 1663990d5c38](reports/v2.9.257/070e8cd4e4e32e38840c2c96575a5e0c51d6ae67100cb6791fb819275d469a7e.md) — 2026-12-22T17:19:27.938289+00:00
+- [v2.9.256 / 670c894c5c57](reports/v2.9.256/b5d591f04fb1bcc56151c1d95ceea1eb664cacfec0da9eba0266bda72889b38d.md) — 2026-12-22T17:19:27.938289+00:00
+- [v2.9.255 / 310ea6a18b07](reports/v2.9.255/50b4c4b99d9219a0ca2e26bffc1e19db6826dc0ea1c777bd2a816ad711091e06.md) — 2026-12-22T17:19:27.938289+00:00
 - [v2.9.254 / af2896354507](reports/v2.9.254/ad77c0e2e7bd3296b61744c07c93400531c8050426067770b81cb38e3ffee26b.md) — 2026-12-22T02:28:52.519827+00:00
 - [v2.9.253 / a0bee91d7894](reports/v2.9.253/05c47e0434f5bbca93df451d81cbe0bbe20d5337b2e333e0a9db70e7184261b7.md) — 2026-12-22T02:28:52.519827+00:00
 - [v2.9.252 / 681a43dd91d0](reports/v2.9.252/6c919141b124db528ac06011f42301769918818acb59c8a19502d2d60f7c6969.md) — 2026-12-21T20:32:07.654823+00:00
