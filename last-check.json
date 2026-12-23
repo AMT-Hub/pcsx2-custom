@@ -1,28 +1,38 @@
 {
   "last_successful_check": {
     "baseline_tag": "v2.9.127",
-    "completed_at": "2026-12-23T03:00:42.723717+00:00",
+    "completed_at": "2026-12-23T18:23:41.703194+00:00",
     "discovery_complete": true,
     "event": "schedule",
-    "latest_nightly_in_scan": "v2.9.258",
-    "new_reports": [],
+    "latest_nightly_in_scan": "v2.9.262",
+    "new_reports": [
+      "v2.9.262",
+      "v2.9.261",
+      "v2.9.260",
+      "v2.9.259"
+    ],
     "pending_reports": 0,
     "run_attempt": 1,
-    "run_url": "https://github.com/AMT-Hub/pcsx2-custom/actions/runs/51233196265/attempts/1",
-    "scan_started_at": "2026-12-23T02:59:51.092420+00:00",
+    "run_url": "https://github.com/AMT-Hub/pcsx2-custom/actions/runs/51405367891/attempts/1",
+    "scan_started_at": "2026-12-23T18:22:31.764023+00:00",
     "source_commit": "a6db35d1770f2d78d3ec8f33df4b2888d171205b"
   },
   "last_successful_scheduled_check": {
     "baseline_tag": "v2.9.127",
-    "completed_at": "2026-12-23T03:00:42.723717+00:00",
+    "completed_at": "2026-12-23T18:23:41.703194+00:00",
     "discovery_complete": true,
     "event": "schedule",
-    "latest_nightly_in_scan": "v2.9.258",
-    "new_reports": [],
+    "latest_nightly_in_scan": "v2.9.262",
+    "new_reports": [
+      "v2.9.262",
+      "v2.9.261",
+      "v2.9.260",
+      "v2.9.259"
+    ],
     "pending_reports": 0,
     "run_attempt": 1,
-    "run_url": "https://github.com/AMT-Hub/pcsx2-custom/actions/runs/51233196265/attempts/1",
-    "scan_started_at": "2026-12-23T02:59:51.092420+00:00",
+    "run_url": "https://github.com/AMT-Hub/pcsx2-custom/actions/runs/51405367891/attempts/1",
+    "scan_started_at": "2026-12-23T18:22:31.764023+00:00",
     "source_commit": "a6db35d1770f2d78d3ec8f33df4b2888d171205b"
   },
   "schema": 1
