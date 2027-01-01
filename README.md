@@ -8,13 +8,16 @@ Discovery is scheduled hourly at **:53 UTC**. GitHub may delay or drop scheduled
 
 ## Check history
 
-- **Last successful check:** [2027-01-01T02:19:55.708424+00:00](https://github.com/AMT-Hub/pcsx2-custom/actions/runs/53074831851/attempts/1) — event `schedule`.
-- **Last successful scheduled check:** [2027-01-01T02:19:55.708424+00:00](https://github.com/AMT-Hub/pcsx2-custom/actions/runs/53074831851/attempts/1) — event `schedule`.
+- **Last successful check:** [2027-01-01T10:27:36.925716+00:00](https://github.com/AMT-Hub/pcsx2-custom/actions/runs/53125418131/attempts/1) — event `schedule`.
+- **Last successful scheduled check:** [2027-01-01T10:27:36.925716+00:00](https://github.com/AMT-Hub/pcsx2-custom/actions/runs/53125418131/attempts/1) — event `schedule`.
 
 Push/manual checks do not verify the scheduled trigger. If the scheduled timestamp is missing or more than three hours old, investigate scheduling in Actions. These are fixed timestamps, not a live health badge. [Machine-readable last check](last-check.json).
 
 ## Reports against the current baseline
 
+- [v2.9.282 / 2e19051c7a7b](reports/v2.9.282/a0340ceac3ec78ba904da317a400fac95105723a50daff16d8bfd0b9d96701bc.md) — 2027-01-01T10:27:00.817836+00:00
+- [v2.9.281 / f9d911256682](reports/v2.9.281/420622f751907d91a20275c009859a9bf8e5b582be63daece6c3bb6e37cf6955.md) — 2027-01-01T10:27:00.817836+00:00
+- [v2.9.280 / c1e8b8aff6d4](reports/v2.9.280/e295e40f3aff11d5b3dce40c1a156912ebceaa75372aa9a291b3c93d68049dfb.md) — 2027-01-01T10:27:00.817836+00:00
 - [v2.9.279 / 1ce8771110fa](reports/v2.9.279/d37296a91688f3f6a7ab2b0d79993298d5ab5fa4dcbdde0b6232531fb35a7243.md) — 2027-01-01T02:19:22.547417+00:00
 - [v2.9.278 / 82b8fb1ea09d](reports/v2.9.278/32a5fa7c9af44eb02c47a0b0d13571cdb25d46d4aa050711f61815437e41a7ca.md) — 2026-12-31T21:43:57.471234+00:00
 - [v2.9.277 / 8ffb6c966903](reports/v2.9.277/4852f9040c57bc59613147162c7c9215dd06bcf73880564b4f64ea92b8f8845c.md) — 2026-12-31T21:43:57.471234+00:00

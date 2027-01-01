@@ -1,0 +1,2579 @@
+{
+  "ahead_by": 342,
+  "assessed_at": "2027-01-01T10:27:00.817836+00:00",
+  "behind_by": 0,
+  "build_permitted": false,
+  "changed_file_list_complete": false,
+  "changed_files": [
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/ISSUE_TEMPLATE/app_bug_report.yaml",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/cron_update_base_translation.yml",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "Controller input / hotkeys"
+      ],
+      "file": ".github/workflows/cron_update_controller_db.yml",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/release_cut_new.yml",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/common/shaderc-changes.patch",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/linux/build-dependencies-qt.sh",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/linux/flatpak/modules/20-sdl3.json",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/linux/flatpak/modules/22-shaderc.json",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/linux/flatpak/modules/23-kddockwidgets.json",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/linux/flatpak/modules/26-libpng.json",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/linux/flatpak/modules/28-rapidyaml.json",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/macos/build-dependencies-universal.sh",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/macos/build-dependencies.sh",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/macos/qt-macos11compat.patch",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/windows/build-dependencies-arm64.bat",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/windows/build-dependencies.bat",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/scripts/windows/ffmpeg-vulkan-portability-subset.patch",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": ".github/workflows/windows_build_qt.yml",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/README.md",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/include/cpuinfo-mock.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/include/cpuinfo.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/api.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/android/properties.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/cache.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/linux/aarch32-isa.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/linux/aarch64-isa.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/linux/api.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/linux/cpuinfo.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/linux/hwcap.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/linux/init.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/mach/init.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/midr.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/uarch.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/windows/init.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/arm/windows/windows-arm-init.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/cpuinfo/internal-api.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/riscv/api.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/riscv/linux/api.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/riscv/linux/cache.c",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/riscv/linux/init.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/riscv/linux/riscv-hw.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/riscv/uarch.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/x86/api.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/x86/init.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/x86/isa.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/x86/linux/api.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/x86/linux/cpuinfo.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/x86/linux/init.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/x86/uarch.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/cpuinfo/src/x86/windows/init.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/d3d12memalloc/CHANGELOG.md",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/d3d12memalloc/README.md",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/d3d12memalloc/include/D3D12MemAlloc.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/d3d12memalloc/src/D3D12MemAlloc.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/discord-rpc/include/discord_rpc.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/discord-rpc/src/serialization.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/fmt/ChangeLog.md",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/fmt/include/fmt/base.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/fmt/include/fmt/compile.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/fmt/include/fmt/format-inl.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/fmt/include/fmt/format.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/fmt/include/fmt/std.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/CHANGELOG.txt",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/CMakeLists.txt",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/README.md",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "Portable settings / launch / updater integration",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/include/imconfig.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/include/imgui.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/include/imgui_freetype.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/include/imgui_internal.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/include/imstb_rectpack.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/include/imstb_textedit.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/include/imstb_truetype.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/src/imgui.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/src/imgui_demo.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/src/imgui_draw.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/src/imgui_freetype.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/src/imgui_tables.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies",
+        "ShaderGlass / graphics / fullscreen / pause UI"
+      ],
+      "file": "3rdparty/imgui/src/imgui_widgets.cpp",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/CMakeLists.txt",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/LICENSE",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/NEWS.md",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/README.md",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/cmake/Findzstd.cmake",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/CMakeLists.txt",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/compat.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/siphash.c",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/siphash.h",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_add.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_add_dir.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_add_entry.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_algorithm_bzip2.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_algorithm_deflate.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_algorithm_xz.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_algorithm_zstd.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_buffer.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_close.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_crypto.c",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_crypto.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_crypto_commoncrypto.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_crypto_commoncrypto.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_crypto_gnutls.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_crypto_gnutls.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_crypto_openssl.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_crypto_openssl.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_crypto_win.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_crypto_win.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_delete.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_dir_add.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_dirent.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_discard.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_entry.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_error.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_error_clear.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_error_get.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_error_get_sys_type.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_error_strerror.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_error_to_str.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_extra_field.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_extra_field_api.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_fclose.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_fdopen.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_file_add.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_file_error_clear.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_file_error_get.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_file_get_comment.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_file_get_external_attributes.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_file_get_offset.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_file_rename.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_file_replace.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_file_set_comment.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_file_set_encryption.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_file_set_external_attributes.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_file_strerror.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_fopen.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_fopen_encrypted.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_fopen_index.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_fopen_index_encrypted.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_fread.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_fseek.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_ftell.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_get_archive_comment.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_get_archive_flag.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_get_encryption_implementation.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_get_file_comment.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_get_name.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_get_num_entries.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_get_num_files.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_hash.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_io_util.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_libzip_version.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_memdup.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_name_locate.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_new.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_open.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_pkware.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_progress.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_random.h",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_random_unix.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_random_uwp.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_random_win32.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_rename.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_replace.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_set_archive_comment.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_set_archive_flag.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_set_default_password.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_set_file_comment.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_set_file_compression.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_set_name.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_accept_empty.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_at_eof.c",
+      "previous_file": null,
+      "status": "added"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_begin_write.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_begin_write_cloning.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_buffer.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_call.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_close.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_commit_write.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_compress.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_crc.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_error.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_file.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_file_common.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_file_stdio.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_file_stdio.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_file_stdio_named.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_file_win32.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_file_win32_ansi.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_file_win32_named.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_file_win32_utf16.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_file_win32_utf8.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_free.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_function.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_get_dostime.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_get_file_attributes.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_is_deleted.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_layered.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_open.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_pass_to_lower_layer.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_pkware_decode.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_pkware_encode.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_read.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_remove.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_rollback_write.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_seek.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_seek_write.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_stat.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_supports.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_tell.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_tell_write.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_window.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_winzip_aes_decode.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_winzip_aes_encode.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_write.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_zip.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_source_zip_new.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_stat.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_stat_index.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_stat_init.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_strerror.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_string.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_unchange.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_unchange_all.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_unchange_archive.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_unchange_data.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_utf-8.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zip_winzip_aes.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/lib/zipint.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/libzip/libzip.vcxproj",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/lzma/include/7zVersion.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/lzma/include/CpuArch.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/lzma/lzma-history.txt",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/lzma/src/XzDec.c",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/README.md",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/include/vixl/aarch64/abi-aarch64.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/include/vixl/aarch64/assembler-aarch64.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/include/vixl/aarch64/cpu-aarch64.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/include/vixl/aarch64/cpu-features-auditor-aarch64.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/include/vixl/aarch64/decoder-aarch64.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/include/vixl/aarch64/decoder-constants-aarch64.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/include/vixl/aarch64/decoder-visitor-map-aarch64.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/include/vixl/aarch64/macro-assembler-aarch64.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/include/vixl/aarch64/simulator-aarch64.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/include/vixl/utils-vixl.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/src/aarch64/assembler-aarch64.cc",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/src/aarch64/assembler-sve-aarch64.cc",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/src/aarch64/cpu-aarch64.cc",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/src/aarch64/cpu-features-auditor-aarch64.cc",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/src/aarch64/decoder-aarch64.cc",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/src/aarch64/disasm-aarch64.cc",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/src/aarch64/logic-aarch64.cc",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/src/aarch64/macro-assembler-aarch64.cc",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/src/aarch64/simulator-aarch64.cc",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vixl/src/cpu-features.cc",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/CHANGELOG.md",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/README.md",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_mem_alloc.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_video/vulkan_video_codec_av1std.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_video/vulkan_video_codec_av1std_decode.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_video/vulkan_video_codec_av1std_encode.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_video/vulkan_video_codec_h264std.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_video/vulkan_video_codec_h264std_decode.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_video/vulkan_video_codec_h264std_encode.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_video/vulkan_video_codec_h265std.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_video/vulkan_video_codec_h265std_decode.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_video/vulkan_video_codec_h265std_encode.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_video/vulkan_video_codec_vp9std.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_video/vulkan_video_codec_vp9std_decode.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vk_video/vulkan_video_codecs_common.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vk_icd.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vk_mem_alloc.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_android.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_beta.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_core.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_directfb.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_fuchsia.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_ggp.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_ios.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_macos.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_metal.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_ohos.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_screen.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_vi.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_wayland.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_win32.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_xcb.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_xlib.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/vulkan/include/vulkan/vulkan_xlib_xrandr.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/xbyak/xbyak/xbyak.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/xbyak/xbyak/xbyak_mnemonic.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Build / dependencies"
+      ],
+      "file": "3rdparty/xbyak/xbyak/xbyak_util.h",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/GameIndex.yaml",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/applications-system.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/back-icon.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/desktop-mode.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/drive-cdrom.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/exit.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/media-cdrom.svg",
+      "previous_file": null,
+      "status": "modified"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/no-save.png",
+      "previous_file": null,
+      "status": "removed"
+    },
+    {
+      "areas": [
+        "Other upstream code / data (review still required)"
+      ],
+      "file": "bin/resources/fullscreenui/no-save.svg",
+      "previous_file": null,
+      "status": "added"
+    }
+  ],
+  "comparison_status": "ahead",
+  "expected_windows_asset": "pcsx2-v2.9.281-windows-x64-Qt.7z",
+  "identity": {
+    "assets": [
+      {
+        "digest": "sha256:3912567c91eaa8a56cfe8f7d46157554988d73fd8e9ac47cb8c2767ffe4251ba",
+        "id": 981499040,
+        "name": "pcsx2-v2.9.281-linux-appimage-x64-Qt.AppImage",
+        "size": 60566008,
+        "state": "uploaded",
+        "updated_at": "2027-01-01T02:58:34Z"
+      },
+      {
+        "digest": "sha256:45dd9b27b325806cbfc8349e8535b0dcd25f9b03ff145f09aac59bf4a099dad6",
+        "id": 981499044,
+        "name": "pcsx2-v2.9.281-linux-flatpak-x64-Qt.flatpak",
+        "size": 28987768,
+        "state": "uploaded",
+        "updated_at": "2027-01-01T02:58:35Z"
+      },
+      {
+        "digest": "sha256:5a1456c90ee6479663a9bee687a90e9e9818d5245b9e22c50d146434f70350d3",
+        "id": 981499046,
+        "name": "pcsx2-v2.9.281-macos-Qt.tar.xz",
+        "size": 24710004,
+        "state": "uploaded",
+        "updated_at": "2027-01-01T02:58:21Z"
+      },
+      {
+        "digest": "sha256:34876242e647fd88e8de773f807db774ed02240e66ac7e4dbe65553a1571cc79",
+        "id": 981499037,
+        "name": "pcsx2-v2.9.281-windows-x64-Qt-symbols.7z",
+        "size": 21297132,
+        "state": "uploaded",
+        "updated_at": "2027-01-01T02:58:32Z"
+      },
+      {
+        "digest": "sha256:25c8587ce81f4e468045cbd8fcee7fe87008269e732be99fc624061e3f7364b8",
+        "id": 981499045,
+        "name": "pcsx2-v2.9.281-windows-x64-Qt.7z",
+        "size": 32023587,
+        "state": "uploaded",
+        "updated_at": "2027-01-01T02:58:35Z"
+      }
+    ],
+    "baseline_commit": "e35cb2c87590bc3d127b3bb4dd222b01e598c9a4",
+    "baseline_tag": "v2.9.127",
+    "commit": "f9d911256682f582ff0f76955b001736b4be29a3",
+    "policy_fingerprint": "15c3ecbf3c5911e3c07caef107ec3d0dc5f3b9f82f4c6e8d0f35dbb4842c545f",
+    "policy_version": 1,
+    "published_at": "2027-01-01T02:58:36Z",
+    "release_id": 506061007,
+    "tag": "v2.9.281"
+  },
+  "integration_checks": [
+    {
+      "actual": "a78edd8e2224129e38fd2a0cd96cc0f6f2f67371295ed150dc1d4a4eeeb06d90",
+      "expected": "629f3d675e82ad19e1bb4a2a8059a6d88b32db3947f2677949b69bbe0f2bf997",
+      "file": "pcsx2-qt/AutoUpdaterDialog.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "a02e657cc1fdd50f48b68602df0463bc886f096e7753525a4f7c458dfb547c9d",
+      "expected": "a02e657cc1fdd50f48b68602df0463bc886f096e7753525a4f7c458dfb547c9d",
+      "file": "pcsx2-qt/DisplayWidget.cpp",
+      "status": "unchanged"
+    },
+    {
+      "actual": "19b625cba048eb8c63e1f9fedbbecdf0ecb112616162ba43de41f74572793d35",
+      "expected": "a0b1009e66854e33920f3a106092ee41b7de29acd882b0935f3fb48c59fef042",
+      "file": "pcsx2-qt/GameList/GameListModel.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "f86f79ef7d346e709271d0d10269adfc2711ef4e4a2dd50735d9b3ade2b43423",
+      "expected": "1ffe8da8dc25575b38f5a3edf89cb494d015347751fe500955f314cd4d31e4c3",
+      "file": "pcsx2-qt/GameList/GameListWidget.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "41b135ab43db859839acd8e4bb074842ea488d3bb5cb30bd012dd0db7e1596a7",
+      "expected": "41b135ab43db859839acd8e4bb074842ea488d3bb5cb30bd012dd0db7e1596a7",
+      "file": "pcsx2-qt/GameList/GameListWidget.h",
+      "status": "unchanged"
+    },
+    {
+      "actual": "8cee70731a9c9a236d6e4c5f8643cf36ee15c8c0a25f1b9347d40d9428e0bd30",
+      "expected": "9d641aba12be80a96fbd9060875af137800d81ab9cb687e2dd8b7e70f10cd3e7",
+      "file": "pcsx2-qt/MainWindow.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "a3da32042e3b159db49036b80514af8016c6cc253c2b001363633c5ca4b952f2",
+      "expected": "9790442d27fc8603e696d1aa81fbcc208dfd396391d666f42114a2dff5cb59a8",
+      "file": "pcsx2-qt/MainWindow.h",
+      "status": "changed"
+    },
+    {
+      "actual": "f80a837868f7c13fa622cdccad35bce915410a5894e15c238619ee38d351e5da",
+      "expected": "37e9b3f09d42c7bb5e1a71bef3aa1ee2d2ff8630e4f7d6aa5248c0d6c79fd9ed",
+      "file": "pcsx2-qt/QtHost.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "94cc3351e4a637da23b9b8a19ee7f6de3cdf14ebc93bd655f82f98b9ab503044",
+      "expected": "94cc3351e4a637da23b9b8a19ee7f6de3cdf14ebc93bd655f82f98b9ab503044",
+      "file": "pcsx2-qt/Settings/GameSummaryWidget.cpp",
+      "status": "unchanged"
+    },
+    {
+      "actual": "4149d9df189104ba805309e0c22a720d473ec54113416b19e1240c0db4557ac8",
+      "expected": "dd0b071b8a590e4f198b8ff09375db61c3bd63ec84ec596a7fe93a5674110d5a",
+      "file": "pcsx2/GameList.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "b759b4a0c01a3b47b6ee52b09de3d888c77ef2cbfa1219744be275c31dfa2fd7",
+      "expected": "4a3392d4701da9efd1c965718bf74a8e463c507c756b01eb9fae299b23ba2cc0",
+      "file": "pcsx2/GameList.h",
+      "status": "changed"
+    },
+    {
+      "actual": "102e70ef564fd16686e004e4746376f2e72313292862911390608374b672cfc7",
+      "expected": "57532cc8ee102995e3ce8138bb45cfa83854f67affe9a4b86f9f81cbc3043e95",
+      "file": "pcsx2/VMManager.cpp",
+      "status": "changed"
+    },
+    {
+      "actual": "49d52e3ccc98037ef62f6405748f1884a76357afe338885c1acfbe6a747ca552",
+      "expected": "49d52e3ccc98037ef62f6405748f1884a76357afe338885c1acfbe6a747ca552",
+      "file": "pcsx2/ps2/BiosTools.cpp",
+      "status": "unchanged"
+    },
+    {
+      "actual": "7aa9e339f2f3efdc4b59c6a8d8f608b0dcca4170fcaf42299570d564be14ac83",
+      "expected": "7aa9e339f2f3efdc4b59c6a8d8f608b0dcca4170fcaf42299570d564be14ac83",
+      "file": "pcsx2/ps2/BiosTools.h",
+      "status": "unchanged"
+    }
+  ],
+  "limitations": [
+    "Path-based hints and file hashes are not behavioural compatibility tests.",
+    "Dependency binaries, official archives and release asset hashes are not verified here.",
+    "Human source review, custom build and Windows acceptance are still required."
+  ],
+  "release_approved": false,
+  "schema": 1,
+  "status": "review-required",
+  "warnings": [
+    "GitHub limits this comparison to 300 files; the full change list needs a local source review."
+  ],
+  "windows_asset_available": true
+}
