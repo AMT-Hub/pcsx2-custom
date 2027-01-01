@@ -806,6 +806,15 @@
       "report": "reports/v2.9.172/a83a1ebb38fcf0a91440a472da6d36fc4f63e34d6b5810490783ad33c4c7ad3d.md",
       "tag": "v2.9.172"
     },
+    "aa0a0d6439e06f01a8a5ef4d5a9c831a8d20710c7ac4ad7592240ebd363d5002": {
+      "assessed_at": "2027-01-01T18:39:53.847015+00:00",
+      "baseline_commit": "e35cb2c87590bc3d127b3bb4dd222b01e598c9a4",
+      "baseline_tag": "v2.9.127",
+      "commit": "99565115ed39b922ceec8998c4bff4ae7c18f4ef",
+      "policy_fingerprint": "15c3ecbf3c5911e3c07caef107ec3d0dc5f3b9f82f4c6e8d0f35dbb4842c545f",
+      "report": "reports/v2.9.284/aa0a0d6439e06f01a8a5ef4d5a9c831a8d20710c7ac4ad7592240ebd363d5002.md",
+      "tag": "v2.9.284"
+    },
     "aa30cf1e0d59bd85b8aa83285993a6098d52ca736c43b96956101302285e098f": {
       "assessed_at": "2026-11-06T18:38:30.872186+00:00",
       "baseline_commit": "e35cb2c87590bc3d127b3bb4dd222b01e598c9a4",
@@ -913,6 +922,15 @@
       "policy_fingerprint": "15c3ecbf3c5911e3c07caef107ec3d0dc5f3b9f82f4c6e8d0f35dbb4842c545f",
       "report": "reports/v2.9.207/b49e87e0a5863980b41a2f9e06ff1dd017f742838f653ca7403002a6b8462677.md",
       "tag": "v2.9.207"
+    },
+    "b4df587309ee49f5d15c44e4e00bc233a0e603256323f3140ae49512c8184942": {
+      "assessed_at": "2027-01-01T18:39:53.847015+00:00",
+      "baseline_commit": "e35cb2c87590bc3d127b3bb4dd222b01e598c9a4",
+      "baseline_tag": "v2.9.127",
+      "commit": "fa430410bacb286b95e1ed0919dab027e253fb07",
+      "policy_fingerprint": "15c3ecbf3c5911e3c07caef107ec3d0dc5f3b9f82f4c6e8d0f35dbb4842c545f",
+      "report": "reports/v2.9.285/b4df587309ee49f5d15c44e4e00bc233a0e603256323f3140ae49512c8184942.md",
+      "tag": "v2.9.285"
     },
     "b546ed909fc56f7683819cb9cdf3045fd8daaddbff737d6f842730c6899653ec": {
       "assessed_at": "2026-11-06T23:35:15.538775+00:00",
@@ -1058,6 +1076,15 @@
       "report": "reports/v2.9.168/d001179816b366a75395f0d41633a4b996103ebd3767729c7175fd9007c2f69c.md",
       "tag": "v2.9.168"
     },
+    "d1ae8b6129438e171298b44787bdc1b80f9a3def747bc02482d207d45d9ffdff": {
+      "assessed_at": "2027-01-01T18:39:53.847015+00:00",
+      "baseline_commit": "e35cb2c87590bc3d127b3bb4dd222b01e598c9a4",
+      "baseline_tag": "v2.9.127",
+      "commit": "5a71e0e9d71990de24849a3715882720ca193bcf",
+      "policy_fingerprint": "15c3ecbf3c5911e3c07caef107ec3d0dc5f3b9f82f4c6e8d0f35dbb4842c545f",
+      "report": "reports/v2.9.286/d1ae8b6129438e171298b44787bdc1b80f9a3def747bc02482d207d45d9ffdff.md",
+      "tag": "v2.9.286"
+    },
     "d2f201076379533a47823c879f1466a0d13f27374b5e310d4d3fab71bbeb9f71": {
       "assessed_at": "2026-12-27T14:06:41.665350+00:00",
       "baseline_commit": "e35cb2c87590bc3d127b3bb4dd222b01e598c9a4",
@@ -1138,6 +1165,15 @@
       "policy_fingerprint": "15c3ecbf3c5911e3c07caef107ec3d0dc5f3b9f82f4c6e8d0f35dbb4842c545f",
       "report": "reports/v2.9.136/d576179c7e44614bbf8c2cba1dbb17311c0923ee3958555fd6201c6963a3ebd1.md",
       "tag": "v2.9.136"
+    },
+    "d67d23deee1728265e3c26e96e5301b1175d737be71797f4dddfe3b450ab43f0": {
+      "assessed_at": "2027-01-01T18:39:53.847015+00:00",
+      "baseline_commit": "e35cb2c87590bc3d127b3bb4dd222b01e598c9a4",
+      "baseline_tag": "v2.9.127",
+      "commit": "a93730cb7dafb4fd221d0f9bd41eaac6f16f1e2e",
+      "policy_fingerprint": "15c3ecbf3c5911e3c07caef107ec3d0dc5f3b9f82f4c6e8d0f35dbb4842c545f",
+      "report": "reports/v2.9.283/d67d23deee1728265e3c26e96e5301b1175d737be71797f4dddfe3b450ab43f0.md",
+      "tag": "v2.9.283"
     },
     "d9a5fe4e5c992bba81e0c161b4f3a37be90cb671720ac182077163dbe02f301b": {
       "assessed_at": "2026-11-12T21:13:43.185327+00:00",
@@ -1394,36 +1430,38 @@
   },
   "last_successful_check": {
     "baseline_tag": "v2.9.127",
-    "completed_at": "2027-01-01T10:27:36.925716+00:00",
+    "completed_at": "2027-01-01T18:40:33.953715+00:00",
     "discovery_complete": true,
     "event": "schedule",
-    "latest_nightly_in_scan": "v2.9.282",
+    "latest_nightly_in_scan": "v2.9.286",
     "new_reports": [
-      "v2.9.282",
-      "v2.9.281",
-      "v2.9.280"
+      "v2.9.286",
+      "v2.9.285",
+      "v2.9.284",
+      "v2.9.283"
     ],
     "pending_reports": 0,
     "run_attempt": 1,
-    "run_url": "https://github.com/AMT-Hub/pcsx2-custom/actions/runs/53125418131/attempts/1",
-    "scan_started_at": "2027-01-01T10:27:00.817836+00:00",
+    "run_url": "https://github.com/AMT-Hub/pcsx2-custom/actions/runs/53181877599/attempts/1",
+    "scan_started_at": "2027-01-01T18:39:53.847015+00:00",
     "source_commit": "a6db35d1770f2d78d3ec8f33df4b2888d171205b"
   },
   "last_successful_scheduled_check": {
     "baseline_tag": "v2.9.127",
-    "completed_at": "2027-01-01T10:27:36.925716+00:00",
+    "completed_at": "2027-01-01T18:40:33.953715+00:00",
     "discovery_complete": true,
     "event": "schedule",
-    "latest_nightly_in_scan": "v2.9.282",
+    "latest_nightly_in_scan": "v2.9.286",
     "new_reports": [
-      "v2.9.282",
-      "v2.9.281",
-      "v2.9.280"
+      "v2.9.286",
+      "v2.9.285",
+      "v2.9.284",
+      "v2.9.283"
     ],
     "pending_reports": 0,
     "run_attempt": 1,
-    "run_url": "https://github.com/AMT-Hub/pcsx2-custom/actions/runs/53125418131/attempts/1",
-    "scan_started_at": "2027-01-01T10:27:00.817836+00:00",
+    "run_url": "https://github.com/AMT-Hub/pcsx2-custom/actions/runs/53181877599/attempts/1",
+    "scan_started_at": "2027-01-01T18:39:53.847015+00:00",
     "source_commit": "a6db35d1770f2d78d3ec8f33df4b2888d171205b"
   },
   "schema": 1
